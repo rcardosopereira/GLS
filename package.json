@@ -1,0 +1,22 @@
+{
+  "name": "gls_challenge",
+  "version": "1.0.0",
+  "description": "Test Automation Challenge",
+  "keywords": [
+    "test",
+    "automation",
+    "cypress",
+    "JavaScript"
+  ],
+  "license": "ISC",
+  "author": "Rafael C. Pereira",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.3"
+  }
+}
